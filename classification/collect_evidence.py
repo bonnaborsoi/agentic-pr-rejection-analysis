@@ -4,10 +4,9 @@ Goal: collect, via the GitHub API, all the text a human would read to decide
       why a PR was rejected -- title, description, conversation comments,
       inline comments and reviews.
 
-IMPORTANT (methodological separation): this script ONLY READS the columns
-owner/repo_name/pull_number/url of the ground truth. The `final_label` column
-(the true label defined by the 3 researchers) is deliberately ignored here --
-it is only used later, in script 2, when COMPARING the result, never
+IMPORTANT to validation run (methodological separation): this script ONLY READS the columns
+owner/repo_name/pull_number/url of the ground truth. The `final_label` column is deliberately 
+ignored here -- it is only used later, in script 2, when COMPARING the result, never
 to influence the collection or the classification.
 
 Output: one JSON object per line, without any label.
