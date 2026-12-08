@@ -51,7 +51,7 @@ Once the classifier is validated, apply it to the real data. This part includes
 the collection step and has **no ground truth** — the classifier runs blind and
 we only look at the distribution of categories.
 
-**Step 1. Collect all rejected Claude Code PRs** (closed, not merged):
+**Step 1. Collect all rejected Claude Code PRs**:
 
 ```bash
 # optional: size the dataset first (raw count, does not save anything)
@@ -68,14 +68,14 @@ python slice_periods.py all_rejected.csv
 # -> initial_period_may_jun_2025.csv  and  final_period_jul_aug_2026.csv
 ```
 
-**Step 3. Collect the evidence for each period** (text only):
+**Step 3. Collect the evidence for each period**:
 
 ```bash
 python collect_evidence.py --input initial_period_may_jun_2025.csv --output evidence_initial.jsonl
 python collect_evidence.py --input final_period_jul_aug_2026.csv   --output evidence_final.jsonl
 ```
 
-**Step 4. Classify each period** (no ground truth — only the category distribution):
+**Step 4. Classify each period**:
 
 ```bash
 python classify.py --evidence-input evidence_initial.jsonl \
