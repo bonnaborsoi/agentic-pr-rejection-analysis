@@ -44,6 +44,6 @@ rejection-reason analysis of Watanabe et al., with two contributions:
 ├── classification/          # LLM classifier, prompt, taxonomy, and validation
 ├── structural-signals/      # CI / merge-state / timeline signals for silent PRs
 ├── analysis/                # supplementary analyses
-├── docs                     # documentation and commands to reproduce the study
+├── docs/                     # documentation and commands to reproduce the study
 └── README.md
 ```
