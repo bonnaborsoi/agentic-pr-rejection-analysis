@@ -12,10 +12,6 @@ reviewers) found, so you can check them by hand.
 The report is printed and also written to a .txt file (named after the input CSV,
 or passed as a third argument), so it can be committed to the repository.
 
-Usage:
-  python inspect_nonunknown_automation.py classificacoes_inicial_232.csv evidencias_inicial_232.jsonl
-  python inspect_nonunknown_automation.py classificacoes_final_222.csv  evidencias_final_222.jsonl
-  python inspect_nonunknown_automation.py <cls.csv> <ev.jsonl> <output.txt>
 """
 
 import sys
@@ -31,13 +27,11 @@ out_txt = sys.argv[3] if len(sys.argv) > 3 else f"nonunknown_automation_{base}.t
 
 UNKNOWN = "Unknown (No feedback provided)"
 
-# --- collect output lines so we can print and also write them to a file ---
 _lines = []
 def emit(s=""):
     print(s)
     _lines.append(s)
 
-# --- same filter as the Unknown inspection; keep them in sync ---
 AUTO_PATTERN = re.compile(
     r'(bot$|\[bot\]|assistant$|-ci$|ci-robot|-robot$|teamcity|git-bot|commenter$|dependabot|renovate|^cla)',
     re.I,
@@ -51,7 +45,6 @@ KNOWN_AUTOMATION = {
 def is_automation(login):
     return login.lower() in KNOWN_AUTOMATION or bool(AUTO_PATTERN.search(login))
 
-# --- map (owner, repo, pr_number) -> label, for NON-Unknown PRs only ---
 c = pd.read_csv(cls_csv)
 label_col = "predicted_label" if "predicted_label" in c.columns else "label_previsto"
 label_by_key = {
@@ -59,7 +52,7 @@ label_by_key = {
     for r in c[c[label_col] != UNKNOWN].itertuples()
 }
 
-with_auto = []        # (url, label, [automation], [non_auto humans], [external])
+with_auto = []
 without_auto = 0
 per_label_total = {}
 per_label_auto = {}
