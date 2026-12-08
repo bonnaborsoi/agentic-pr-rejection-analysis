@@ -1,0 +1,233 @@
+owner,repo,pr_number,predicted_label,n_conv_comments,n_inline_comments,n_reviews
+greggh,claude-code.nvim,25,Submission for Verification,4,4,2
+digital-asset,daml,21201,Contain choices of non-optimal design solutions,2,0,0
+567-labs,instructor,1536,Unknown (No feedback provided),1,0,1
+CherryHQ,cherry-studio,7653,Unknown (No feedback provided),0,0,0
+epiforecasts,EpiNow2,1084,Do not add value,6,11,6
+dmmulroy,.dotfiles,7,Not sure,1,0,0
+leeari95,ACNH-wiki,96,Unknown (No feedback provided),1,0,0
+qltysh,qlty-action,94,Unknown (No feedback provided),2,0,1
+pulumi,actions,1375,Unknown (No feedback provided),0,0,0
+rcourtman,Pulse,150,Introduce merge conflicts,1,0,0
+connectbot,connectbot,1524,Are implementated by other PRs/developers,2,0,0
+MinBZK,NeRDS,37,Are implementated by other PRs/developers,2,3,1
+handley-lab,mcp-handley-lab,9,Unknown (No feedback provided),0,0,0
+cloudflare,workerd,4198,Contain choices of non-optimal design solutions,8,10,10
+ManoManoTech,firefighter-incident,154,Unknown (No feedback provided),1,0,0
+getsentry,XcodeBuildMCP,56,Are implementated by other PRs/developers,1,0,0
+decocms,studio,623,Introduce bugs / break APIs / breaks compatibility,10,0,0
+jackielii,structpages,2,Unknown (No feedback provided),1,0,0
+rishigundakaram,cadquery-mcp-server,12,Are inactivie: (author / community ),1,0,0
+logseq,logseq,11891,Unknown (No feedback provided),0,0,0
+galacean,engine,2651,Unknown (No feedback provided),2,0,1
+HaveFunTech,saga-cli,10,Unknown (No feedback provided),0,0,1
+claude-did-this,MCPControl,176,Contain choices of non-optimal design solutions,0,0,2
+litestar-org,litestar,4225,Contain choices of non-optimal design solutions,6,0,0
+RafaelGodoyEbert,ViralCutter,2,Are implementated by other PRs/developers,2,0,0
+nats-io,terraform-provider-jetstream,154,Are implementated by other PRs/developers,5,0,1
+Akira-Papa,claude-code-action,21,Are obsolete,2,0,0
+pulsemcp,mcp-servers,21,Submission for Verification,1,0,0
+weaviate,weaviate,8232,Are implementated by other PRs/developers,5,3,4
+silvabyte,codeloops,42,Unknown (No feedback provided),0,0,0
+fishaudio,fish-speech,985,Submission for Verification,1,0,0
+blackjax-devs,blackjax,793,Submission for Verification,1,0,0
+seatedro,glyph,30,Are implementated by other PRs/developers,1,2,2
+cockroachdb,cockroach,147358,Unknown (No feedback provided),1,0,1
+EspressoSystems,espresso-network,3220,Unknown (No feedback provided),1,0,0
+Wirasm,dylan,20,Unknown (No feedback provided),0,0,0
+connectbot,connectbot,1523,Are implementated by other PRs/developers,2,0,0
+MasterOfBinary,gobatch,48,Are obsolete,1,1,2
+zenml-io,zenml-projects,227,Unknown (No feedback provided),0,1,2
+tomcarman,skystats,9,Unknown (No feedback provided),0,0,0
+coder,claudecode.nvim,12,Unknown (No feedback provided),0,0,0
+Aider-AI,aider,4090,Are implementated by other PRs/developers,6,0,0
+Shopify,roast,77,Are implementated by other PRs/developers,1,0,0
+coder,claudecode.nvim,8,Unknown (No feedback provided),0,0,0
+alchemy-run,alchemy-async,403,Contain choices of non-optimal design solutions,11,15,6
+picsoritdidnthappen,poidh-app,665,Unknown (No feedback provided),2,0,0
+ibis-ssl,crane,895,Not sure,2,0,0
+getsentry,sentry,94508,Unknown (No feedback provided),0,0,0
+Club-Alpin-Lyon-Villeurbanne,plateforme-club-alpin,1093,Are obsolete,4,0,1
+evmts,tevm,1841,Unknown (No feedback provided),3,0,0
+evstack,ev-node,2414,Are implementated by other PRs/developers,5,3,6
+BeehiveInnovations,pal-mcp-server,81,Unknown (No feedback provided),0,10,2
+tmc,langchaingo,1264,Unknown (No feedback provided),0,2,2
+evmts,tevm,1846,Unknown (No feedback provided),3,40,1
+derekg,ts-ssh,16,Are implementated by other PRs/developers,5,0,0
+nwiizo,claudelytics,5,Unknown (No feedback provided),0,0,0
+approvals,ApprovalTests.Python,210,Are implementated by other PRs/developers,2,0,0
+wvlet,uni,161,Unknown (No feedback provided),0,5,2
+basicmachines-co,basic-memory,160,Are implementated by other PRs/developers,1,1,1
+silvabyte,codeloops,44,Unknown (No feedback provided),0,0,0
+AthenZ,athenz,3000,Unknown (No feedback provided),3,6,2
+dimagi,open-chat-studio,1793,Contain choices of non-optimal design solutions,1,2,2
+11cafe,jaaz,130,Are implementated by other PRs/developers,10,2,2
+woocommerce,woocommerce-gateway-stripe,4412,Are too large,4,27,17
+compiler-explorer,infra,1657,Do not add value,1,0,0
+sora-ichigo,dotfiles,22,Unknown (No feedback provided),0,0,0
+mattermost,docs,8091,Unknown (No feedback provided),2,0,0
+formax68,memoChron,19,Unknown (No feedback provided),0,0,0
+MSDLLCpapers,teal-agents,96,Contain choices of non-optimal design solutions,1,0,0
+FinAegis,core-banking-prototype-laravel,83,Are implementated by other PRs/developers,1,0,0
+a2aproject,A2A,439,Unknown (No feedback provided),1,0,0
+sublime-security,sublime-rules,2868,Unknown (No feedback provided),0,0,0
+derekg,ts-ssh,13,Are implementated by other PRs/developers,3,0,0
+mauro3,WhereTheWaterFlows.jl,38,Do not add value,2,0,0
+handley-lab,blackjax,17,Are obsolete,1,0,0
+ithacaxyz,relay,815,Unknown (No feedback provided),0,0,0
+Wirasm,dylan,40,Not sure,1,0,0
+HikaruEgashira,parsentry,133,Unknown (No feedback provided),0,0,0
+pulumi,docs,15211,Unknown (No feedback provided),1,0,0
+Azure,static-web-apps-cli,965,Unknown (No feedback provided),0,0,0
+KOBA789,human-in-the-loop,8,Are not in the community interest,2,0,0
+rawkode-academy,rawkode-academy,643,Unknown (No feedback provided),0,32,3
+pytorch,test-infra,6812,Unknown (No feedback provided),1,0,0
+clusterzx,paperless-ai,507,Unknown (No feedback provided),0,0,0
+panther-labs,mcp-panther,89,Unknown (No feedback provided),2,0,0
+phantompane,phantom,200,Contain choices of non-optimal design solutions,2,0,0
+rryam,VecturaKit,28,Unknown (No feedback provided),0,0,1
+crmne,ruby_llm,199,Are obsolete,2,3,3
+MasterOfBinary,gobatch,50,Unknown (No feedback provided),1,2,2
+wannabeOG,Mask-RCNN,24,Submission for Verification,1,0,0
+rizethereum,claude-code-requirements-builder,3,Unknown (No feedback provided),0,0,0
+cyrusagents,cyrus,22,Unknown (No feedback provided),0,0,0
+datahub-project,datahub,13676,Are implementated by other PRs/developers,2,7,5
+claude-did-this,claude-hub,113,Introduce bugs / break APIs / breaks compatibility,12,5,8
+anomalyco,opencode,371,Are implementated by other PRs/developers,11,0,0
+mrboxtobox,obsidian-related-notes,3,Unknown (No feedback provided),0,0,0
+yosupo06,library-checker-judge,489,Unknown (No feedback provided),0,0,0
+Wirasm,dylan,42,Submission for Verification,1,0,0
+wavetermdev,waveterm,2186,Are implementated by other PRs/developers,3,0,0
+basicmachines-co,basic-memory,194,Do not add value,5,0,0
+greggh,claude-code.nvim,34,Are implementated by other PRs/developers,5,0,0
+Kroisse,tribute,7,Unknown (No feedback provided),1,3,1
+steipete,macos-automator-mcp,17,Unknown (No feedback provided),0,0,0
+HikaruEgashira,parsentry,45,Unknown (No feedback provided),1,1,1
+modelcontextprotocol,servers,2210,Are inactivie: (author / community ),1,0,1
+GoogleCloudPlatform,cloud-foundation-fabric,3082,Unknown (No feedback provided),1,0,0
+github,github-mcp-server,368,Unknown (No feedback provided),0,0,0
+bobmatnyc,ai-code-review,30,Introduce merge conflicts,1,0,0
+airweave-ai,airweave,707,Unknown (No feedback provided),0,7,1
+Nine-Minds,alga-psa,552,Unknown (No feedback provided),0,0,0
+modelcontextprotocol,modelcontextprotocol,532,Unknown (No feedback provided),0,0,0
+567-labs,instructor,1547,Unknown (No feedback provided),1,0,1
+bmoscon,cryptofeed,1086,Are not in the community interest,1,0,0
+solanakite,anchor-escrow-2026,2,Unknown (No feedback provided),0,0,0
+tsenoner,protspace,13,Unknown (No feedback provided),0,0,0
+crowi,crowi,887,Are implementated by other PRs/developers,1,0,0
+constverum,ProxyBroker,209,Unknown (No feedback provided),0,0,0
+php-llm,llm-chain,362,Contain choices of non-optimal design solutions,5,1,1
+pulsemcp,mcp-servers,26,Submission for Verification,1,0,0
+sora-ichigo,dotfiles,21,Unknown (No feedback provided),0,0,0
+fishaudio,fish-speech,984,Submission for Verification,1,0,0
+google-gemini,gemini-cli,2123,Submission for Verification,2,0,0
+turbot,guardrails-samples,945,Unknown (No feedback provided),2,0,0
+claude-did-this,claude-hub,53,Submission for Verification,0,0,0
+filecoin-project,lotus,13172,Are implementated by other PRs/developers,2,0,3
+cyrusagents,cyrus,42,Are implementated by other PRs/developers,1,0,0
+fastrepl,anarlog,720,Are implementated by other PRs/developers,3,0,0
+aws,aws-mwaa-local-runner,436,Unknown (No feedback provided),0,0,0
+maragudk,gai,95,Are implementated by other PRs/developers,5,2,1
+a2aproject,A2A,438,Unknown (No feedback provided),1,0,0
+openshift,cloud-credential-operator,879,Are inactivie: (author / community ),11,0,0
+JessicaTegner,pypandoc,405,Unknown (No feedback provided),0,0,0
+WolframResearch,Chatbook,1148,Unknown (No feedback provided),0,0,0
+kbwo,ccmanager,25,Are too large,2,0,0
+jxnl,kura,40,Unknown (No feedback provided),1,1,1
+coder,claudecode.nvim,5,Unknown (No feedback provided),0,0,0
+phantompane,phantom,168,Unknown (No feedback provided),0,0,0
+open-turo,swift-test-drs,61,Are implementated by other PRs/developers,1,1,1
+anthropics,orjson,5,Contain choices of non-optimal design solutions,0,8,1
+kesslerio,attio-mcp-server,326,Are implementated by other PRs/developers,1,0,0
+modelcontextprotocol,modelcontextprotocol,666,Are implementated by other PRs/developers,1,0,0
+ethpandaops,lab,39,Unknown (No feedback provided),0,0,0
+firecrawl,firecrawl,1524,Unknown (No feedback provided),0,0,0
+nanodeath,godot-light-sensor,5,Unknown (No feedback provided),0,0,0
+coder,claudecode.nvim,7,Unknown (No feedback provided),0,0,0
+estuary,connectors,3000,Are implementated by other PRs/developers,2,0,1
+team-mirai-volunteer,action-board,719,Not sure,4,9,5
+claude-did-this,claude-hub,50,Unknown (No feedback provided),6,3,6
+coder,claudecode.nvim,9,Unknown (No feedback provided),0,0,0
+askui,python-sdk,82,Contain choices of non-optimal design solutions,1,0,1
+byme8,ZeroQL,136,Unknown (No feedback provided),0,0,0
+evmts,tevm,1837,Unknown (No feedback provided),3,0,0
+pulsemcp,mcp-servers,48,Submission for Verification,0,0,0
+Pittan,vibranium,22,Unknown (No feedback provided),0,0,0
+elevenlabs,elevenlabs-mcp,46,Are inactivie: (author / community ),6,5,1
+aj47,techfren-discord-bot,50,Unknown (No feedback provided),1,1,1
+RaiAnsar,claude_code-gemini-mcp,2,Unknown (No feedback provided),1,0,0
+mlflow,mlflow,16476,Unknown (No feedback provided),1,1,3
+claude-did-this,claude-hub,47,Unknown (No feedback provided),9,6,9
+gakonst,clap-mcp,1,Are implementated by other PRs/developers,1,0,0
+google-gemini,gemini-fullstack-langgraph-quickstart,47,Are implementated by other PRs/developers,3,0,0
+claude-did-this,claude-hub,136,Unknown (No feedback provided),1,0,0
+elizaOS,eliza,5253,Unknown (No feedback provided),1,0,1
+renlabs-dev,torus-ts,253,Unknown (No feedback provided),7,10,1
+leeari95,ACNH-wiki,103,Unknown (No feedback provided),1,0,0
+fastapi,full-stack-fastapi-template,1642,Unknown (No feedback provided),0,0,0
+radius-project,radius,9803,Unknown (No feedback provided),4,0,0
+panther-labs,mcp-panther,80,Unknown (No feedback provided),4,5,7
+freenet,freenet-core,1648,Are obsolete,1,0,0
+community-scripts,ProxmoxVE,4827,Contain choices of non-optimal design solutions,4,0,0
+superglue-ai,superglue,181,Do not add value,2,0,0
+meilisearch,documentation,3280,Unknown (No feedback provided),1,3,2
+567-labs,instructor,1552,Contain choices of non-optimal design solutions,3,1,4
+leeari95,ACNH-wiki,104,Unknown (No feedback provided),1,0,0
+snarktank,ai-dev-tasks,6,Contain choices of non-optimal design solutions,3,0,0
+kubosho,blog.kubosho.com,2055,Unknown (No feedback provided),1,0,0
+Shopify,extensions-templates,267,Submission for Verification,1,0,0
+NordSecurity,uniffi-bindgen-go,77,Are implementated by other PRs/developers,6,0,0
+mattytrentini,mpbuild,84,Are implementated by other PRs/developers,1,0,0
+mitsuhiko,minijinja,802,Unknown (No feedback provided),0,0,0
+baleen37,dotfiles,161,Unknown (No feedback provided),3,0,0
+iannuttall,task-magic,2,Unknown (No feedback provided),0,0,0
+baleen37,dotfiles,77,Unknown (No feedback provided),0,0,0
+steipete,VibeMeter,19,Are not in the community interest,3,0,1
+emsi,claude-desktop,21,Are implementated by other PRs/developers,8,0,0
+zaidmukaddam,scira,171,Unknown (No feedback provided),0,0,0
+steipete,steipete.me,91,Unknown (No feedback provided),1,0,0
+leeari95,ACNH-wiki,92,Unknown (No feedback provided),0,0,0
+openclaw,Peekaboo,10,Unknown (No feedback provided),0,0,0
+UMEP-dev,SUEWS,415,Unknown (No feedback provided),0,0,0
+derekg,ts-ssh,15,Are implementated by other PRs/developers,3,0,0
+ethpandaops,ai-cookbook,1,Unknown (No feedback provided),0,0,0
+jxnl,kura,55,Unknown (No feedback provided),1,0,0
+conceptadev,mix,650,Unknown (No feedback provided),1,0,0
+leeari95,ACNH-wiki,107,Unknown (No feedback provided),1,0,0
+ruby,ruby,13709,Are not in the community interest,2,0,0
+modelcontextprotocol,typescript-sdk,612,Are implementated by other PRs/developers,4,0,0
+claude-did-this,claude-hub,11,Unknown (No feedback provided),0,10,1
+coder,claudecode.nvim,4,Unknown (No feedback provided),0,0,0
+leeari95,ACNH-wiki,102,Unknown (No feedback provided),0,0,0
+PSPDFKit,awesome-nutrient,125,Are too large,1,0,0
+pulumi,pulumi,19404,No Confidence in AI-Generated Code,0,18,7
+codeforpdx,tenantfirstaid,137,Contain choices of non-optimal design solutions,2,0,0
+pulsemcp,mcp-servers,18,Submission for Verification,1,0,0
+BerriAI,litellm,11218,Are inactivie: (author / community ),7,0,1
+community-scripts,ProxmoxVE,4969,Are implementated by other PRs/developers,1,0,0
+JoeDupuis,summoncircle,90,Unknown (No feedback provided),0,0,0
+steipete,VibeMeter,10,Unknown (No feedback provided),3,0,0
+Koenkk,zigbee-herdsman-converters,9270,Unknown (No feedback provided),0,0,0
+mem0ai,mem0,2994,Are obsolete,6,0,0
+coder,claudecode.nvim,11,Unknown (No feedback provided),0,0,0
+dotabuff,manta,169,Unknown (No feedback provided),0,0,0
+claude-did-this,claude-hub,10,Unknown (No feedback provided),0,10,1
+netboxlabs,netbox-mcp-server,22,Are not in the community interest,1,0,0
+xing5,mcp-google-sheets,15,Are implementated by other PRs/developers,3,5,4
+tphakala,birdnet-go,829,Unknown (No feedback provided),1,0,0
+dustindclark,homebridge-pentair-intellicenter,154,Unknown (No feedback provided),0,0,0
+cyrusagents,cyrus,32,Unknown (No feedback provided),0,0,0
+tphakala,birdnet-go,830,Unknown (No feedback provided),1,1,1
+cartridge-gg,controller,1771,Unknown (No feedback provided),1,0,0
+owid,etl,4594,Contain choices of non-optimal design solutions,3,0,0
+modelcontextprotocol,servers,2005,Are implementated by other PRs/developers,1,0,0
+fastapi,full-stack-fastapi-template,1644,Are not in the community interest,1,0,0
+cloudflare,workerd,4241,Unknown (No feedback provided),1,0,1
+Shopify,cli,5933,Unknown (No feedback provided),5,0,1
+hzrd149,applesauce,19,Contain choices of non-optimal design solutions,1,14,1
+smn2gnt,MCP-Salesforce,8,Unknown (No feedback provided),0,0,0
+PipedreamHQ,pipedream,16563,Unknown (No feedback provided),2,1,1
+TryQuiet,quiet,2874,Unknown (No feedback provided),0,0,0
+ccusage,ccusage,144,Are implementated by other PRs/developers,12,7,4
+MasterOfBinary,gobatch,49,Are implementated by other PRs/developers,1,1,2
+nandemo-ya,kecs,103,Unknown (No feedback provided),0,0,0

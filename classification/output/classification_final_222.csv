@@ -1,0 +1,223 @@
+owner,repo,pr_number,predicted_label,n_conv_comments,n_inline_comments,n_reviews
+ostapondo,Plonk,99,Unknown (No feedback provided),0,0,0
+nubbymong,claude-command-center,110,Are obsolete,2,0,0
+mixelpixx,KiCAD-MCP-Server,278,Are implementated by other PRs/developers,4,0,0
+ollama,ollama,17469,Unknown (No feedback provided),0,0,0
+AshfordFamily,recvx-decomp,42,Unknown (No feedback provided),0,0,0
+arkavo-org,opentdf-rs,92,Are implementated by other PRs/developers,1,0,0
+hesorchen,muselab,65,Are implementated by other PRs/developers,1,0,0
+bettercallzaal,sparkz,254,Are implementated by other PRs/developers,2,0,0
+Mininglamp-OSS,octo-web,1106,Unknown (No feedback provided),4,0,4
+RL-Align,RL-Kernel,317,Unknown (No feedback provided),1,0,0
+zed-industries,extensions,6751,Are inactivie: (author / community ),4,0,1
+Unitech,pm2,6131,Are implementated by other PRs/developers,3,0,0
+PostHog,posthog.com,19281,Unknown (No feedback provided),1,0,0
+ollama,ollama,17462,Unknown (No feedback provided),0,0,0
+bettercallzaal,sparkz,234,Are implementated by other PRs/developers,2,0,0
+bettercallzaal,sparkz,271,Are implementated by other PRs/developers,2,0,0
+Tencent,teamai-cli,136,Unknown (No feedback provided),0,0,0
+dennisadriaans,openrun,24,Are implementated by other PRs/developers,1,0,0
+bekatom,awesome-growth-hacking,48,Unknown (No feedback provided),0,0,0
+starkware-libs,sequencer,14868,Unknown (No feedback provided),2,0,0
+Merit-Systems,x402scan,1047,Are obsolete,2,0,0
+baseballyama,rsvelte,2279,Are implementated by other PRs/developers,2,0,1
+Hardhat-Enterprises,Policy-Deployment-Engine,442,Are implementated by other PRs/developers,1,0,0
+jito-foundation,jito-solana,1500,Unknown (No feedback provided),1,1,1
+bettercallzaal,sparkz,241,Are implementated by other PRs/developers,2,0,0
+tolkonepiu,best-of-mcp-servers,318,Do not add value,1,0,0
+Akkudoktor-EOS,EOS,1170,Are implementated by other PRs/developers,1,1,1
+getnao,nao,1187,Unknown (No feedback provided),1,2,2
+zed-industries,extensions,7069,Are inactivie: (author / community ),9,0,0
+SilvioBaratto,optimizer,1056,Unknown (No feedback provided),0,0,0
+dailydotdev,apps,6343,Unknown (No feedback provided),2,0,0
+GEECS-BELLA,GEECS-Plugins,459,Unknown (No feedback provided),0,0,0
+n8n-io,n8n-docs,4973,Unknown (No feedback provided),1,0,1
+scalar,laravel,20,Are not in the community interest,1,0,1
+bettercallzaal,sparkz,239,Are implementated by other PRs/developers,2,0,0
+vaadin,flow-components,9772,Not sure,2,8,5
+proliferate-ai,proliferate,1152,Are implementated by other PRs/developers,3,0,0
+bettercallzaal,sparkz,261,Are implementated by other PRs/developers,2,0,0
+medik8s,fence-agents-remediation,215,Do not add value,5,0,0
+vllm-project,vllm-omni,5727,Unknown (No feedback provided),0,0,0
+bettercallzaal,sparkz,257,Are implementated by other PRs/developers,2,0,0
+CERTCC,Vultron,1459,Are obsolete,1,0,0
+JuliusBrussee,caveman,724,Unknown (No feedback provided),0,0,0
+starkware-libs,sequencer,14861,Unknown (No feedback provided),2,0,0
+libukai,awesome-agent-skills,109,Are obsolete,2,0,0
+Iternio-Planning-AB,react-native-auto-play,101,Unknown (No feedback provided),1,0,0
+maxisi,ringdown,159,Unknown (No feedback provided),1,0,0
+SumoLogic,sumologic-documentation,6896,Are implementated by other PRs/developers,1,7,2
+starkware-libs,sequencer,14858,Unknown (No feedback provided),3,0,0
+ansible,metrics-utility,489,Contain choices of non-optimal design solutions,7,0,0
+ansible,ansible-ai-connect-service,2091,Unknown (No feedback provided),2,0,0
+NVIDIA-NeMo,RL,3149,Unknown (No feedback provided),1,0,0
+JuliusBrussee,caveman,719,Unknown (No feedback provided),0,0,0
+enaqx,awesome-react,1816,Unknown (No feedback provided),0,0,0
+sonpiaz,haynoi,8,Unknown (No feedback provided),0,0,0
+nntrainer,nntrainer,4054,Are implementated by other PRs/developers,3,0,0
+ggsegverse,ggseg,155,Are implementated by other PRs/developers,7,0,0
+lukevella,rallly,2574,Unknown (No feedback provided),3,0,0
+OtterMind,Chat2DB,2514,Are implementated by other PRs/developers,1,0,1
+arkavo-org,opentdf-rs,93,Are obsolete,1,0,0
+fullsend-ai,fullsend,2861,Are obsolete,9,1,2
+starkware-libs,sequencer,14863,Unknown (No feedback provided),2,0,0
+proliferate-ai,proliferate,981,Unknown (No feedback provided),2,4,1
+bettercallzaal,sparkz,255,Are implementated by other PRs/developers,2,0,0
+naporin0624,electron-texture-bridge,61,Are obsolete,1,0,0
+naporin0624,electron-texture-bridge,59,Are obsolete,1,0,0
+shareAI-lab,learn-claude-code,440,Contain choices of non-optimal design solutions,1,0,0
+Solido,awesome-flutter,1049,Unknown (No feedback provided),0,0,0
+ksharma-xyz,KRAIL,1756,Are implementated by other PRs/developers,2,0,0
+bettercallzaal,sparkz,230,Are implementated by other PRs/developers,2,0,0
+runesleo,claude-code-workflow,9,Unknown (No feedback provided),0,0,0
+Farama-Foundation,PettingZoo,1399,Are implementated by other PRs/developers,5,0,0
+ROCm,rocm-systems,9368,Unknown (No feedback provided),4,1,1
+lightdash,lightdash,26663,Are implementated by other PRs/developers,8,1,1
+bettercallzaal,sparkz,263,Are implementated by other PRs/developers,2,0,0
+punkpeye,awesome-mcp-servers,9562,Are inactivie: (author / community ),3,0,0
+livekit,protocol,1660,Are implementated by other PRs/developers,3,0,0
+ai-outfitter,outfitter,116,Are implementated by other PRs/developers,1,0,0
+sgl-project,sglang,30558,Submission for Verification,5,0,0
+joho,awesome-code-review,135,Unknown (No feedback provided),0,0,0
+maxisi,ringdown,160,Submission for Verification,1,1,1
+starkware-libs,sequencer,14867,Unknown (No feedback provided),2,0,0
+N0819,Sonder_Engine,11,Unknown (No feedback provided),0,0,0
+nubbymong,claude-command-center,109,Are obsolete,2,0,0
+EpicGames,lore,146,Unknown (No feedback provided),2,0,0
+wbingli,zsh-claudecode-completion,179,Unknown (No feedback provided),0,0,0
+Extelligence-ai,bagel,141,Are implementated by other PRs/developers,1,8,3
+blpsoares,agentistics,46,Contain choices of non-optimal design solutions,1,0,0
+ncecere,terraform-provider-litellm,130,Are implementated by other PRs/developers,2,0,0
+bettercallzaal,sparkz,228,Are implementated by other PRs/developers,2,0,0
+naporin0624,electron-texture-bridge,60,Are obsolete,1,0,0
+FormalizedFormalLogic,Foundation,861,Are implementated by other PRs/developers,1,0,0
+vellum-ai,vellum-assistant,37056,Unknown (No feedback provided),1,0,0
+evcc-io,evcc,32743,Contain choices of non-optimal design solutions,6,0,1
+ollama,ollama,17466,Unknown (No feedback provided),0,0,0
+MercurieVV,ScalaSemantic,283,Are implementated by other PRs/developers,1,0,0
+n8n-io,n8n-docs,4956,Are obsolete,3,0,1
+organvm-iv-taxis,a-i--skills,30,Are implementated by other PRs/developers,3,0,0
+punkpeye,awesome-mcp-servers,10132,Introduce merge conflicts,3,0,0
+crewAIInc,crewAI,6485,Unknown (No feedback provided),8,0,6
+riscv,riscv-arch-test,1919,Are obsolete,2,0,0
+starkware-libs,sequencer,14866,Unknown (No feedback provided),2,0,0
+bettercallzaal,sparkz,232,Are implementated by other PRs/developers,2,0,0
+punktfunk,client-webos,51,Are implementated by other PRs/developers,1,0,0
+medik8s,node-healthcheck-operator,420,Do not add value,7,0,0
+near,nearcore,16058,Unknown (No feedback provided),1,0,0
+IgorGanapolsky,ThumbGate,3097,Introduce merge conflicts,6,1,1
+bettercallzaal,sparkz,273,Are implementated by other PRs/developers,2,0,0
+ROCm,rocm-systems,8673,Increase complexity,4,9,3
+kunchenguid,firstmate,280,Are inactivie: (author / community ),1,0,0
+OtterMind,Chat2DB,2510,Are obsolete,1,0,1
+lukevella,rallly,2617,Are implementated by other PRs/developers,3,0,0
+Tencent,teamai-cli,120,Unknown (No feedback provided),0,0,0
+open-learning-exchange,myplanet,15569,Submission for Verification,0,0,0
+kernel-patches,bpf,13065,Are inactivie: (author / community ),5,89,85
+jvogan,a-fable-of-codexes,2,Are implementated by other PRs/developers,1,0,0
+n8n-io,n8n-docs,4997,Unknown (No feedback provided),1,0,0
+PostHog,context-mill,358,Are implementated by other PRs/developers,2,0,0
+jpsnover,ai-triad-research,399,Unknown (No feedback provided),0,0,0
+e2b-dev,E2B,1520,Unknown (No feedback provided),5,2,2
+proliferate-ai,proliferate,998,Are implementated by other PRs/developers,3,2,1
+punkpeye,awesome-mcp-servers,11162,Are inactivie: (author / community ),3,0,0
+permission-protocol,deploy-gate,68,Unknown (No feedback provided),2,0,0
+bettercallzaal,sparkz,240,Are implementated by other PRs/developers,2,0,0
+Systemorph,MeshWeaver,165,Are implementated by other PRs/developers,6,0,0
+dust-tt,dust,29030,Unknown (No feedback provided),2,0,1
+2witstudios,PageSpace,1935,Unknown (No feedback provided),1,0,0
+forge-sdlc,forge,203,Contain choices of non-optimal design solutions,1,0,0
+nubbymong,claude-command-center,108,Are obsolete,2,0,0
+gobii-ai,gobii-platform,1461,Submission for Verification,0,0,0
+ollama,ollama,17465,Unknown (No feedback provided),0,0,0
+dust-tt,dust,28841,Unknown (No feedback provided),1,0,1
+ollama,ollama,17461,Unknown (No feedback provided),0,0,0
+ai-outfitter,outfitter,109,Are obsolete,1,0,0
+ansible,ansible-ai-connect-service,2109,Contain choices of non-optimal design solutions,4,0,1
+SonarSource,sonar-scanner-msbuild,3195,Unknown (No feedback provided),3,0,1
+ansible,metrics-utility,490,Are implementated by other PRs/developers,6,0,0
+adr,adr.github.io,108,Unknown (No feedback provided),0,0,0
+ollama,ollama,17468,Unknown (No feedback provided),0,0,0
+sambitcreate,aiden-agent,8,Introduce bugs / break APIs / breaks compatibility,1,0,1
+punkpeye,awesome-mcp-servers,9804,Are inactivie: (author / community ),4,0,0
+ai-outfitter,outfitter,110,Are implementated by other PRs/developers,2,0,0
+lightdash,lightdash,26662,Are implementated by other PRs/developers,8,6,3
+IrosTheBeggar,mStream,719,Unknown (No feedback provided),0,0,0
+grandamenium,cortextos,792,Unknown (No feedback provided),0,0,0
+comet-ml,opik-mcp,158,Are implementated by other PRs/developers,1,0,0
+UiPath,skills,1920,Unknown (No feedback provided),2,0,0
+bettercallzaal,sparkz,252,Are implementated by other PRs/developers,2,0,0
+proliferate-ai,proliferate,825,Are implementated by other PRs/developers,3,5,1
+starkware-libs,sequencer,14865,Unknown (No feedback provided),2,0,0
+r-spade,ormah,130,Are implementated by other PRs/developers,1,0,0
+bettercallzaal,sparkz,265,Are implementated by other PRs/developers,2,0,0
+vercel,next.js,97245,Submission for Verification,3,0,0
+ollama,ollama,17460,Unknown (No feedback provided),0,0,0
+kubeflow,spark-operator,3104,Unknown (No feedback provided),2,0,0
+sandialabs,atlas-ui-3,722,Unknown (No feedback provided),2,1,2
+ROCm,TheRock,6885,Are implementated by other PRs/developers,3,0,1
+starkware-libs,sequencer,14827,Submission for Verification,2,0,1
+punkpeye,awesome-mcp-servers,9537,Are implementated by other PRs/developers,3,0,0
+proliferate-ai,proliferate,817,Are implementated by other PRs/developers,3,1,1
+starkware-libs,sequencer,14860,Unknown (No feedback provided),2,0,0
+radixark,Megatron-LM,69,Introduce bugs / break APIs / breaks compatibility,1,0,0
+naporin0624,electron-texture-bridge,63,Are obsolete,1,0,0
+vltpkg,vltpkg,1763,Unknown (No feedback provided),1,0,0
+medik8s,node-maintenance-operator,176,Do not add value,4,0,0
+openclaw,openclaw,98622,Are inactivie: (author / community ),6,0,0
+n8n-io,n8n-docs,4971,Unknown (No feedback provided),1,1,1
+nubbymong,claude-command-center,105,Are obsolete,2,0,0
+argos-ci,argos,2425,Contain choices of non-optimal design solutions,1,9,8
+NixOS,nixpkgs,545005,Are not in the community interest,1,0,2
+huggingface,autotrain-advanced,964,Unknown (No feedback provided),1,0,0
+n8n-io,n8n-docs,5151,Are implementated by other PRs/developers,3,5,2
+ethereum-optimism,optimism,21800,Are inactivie: (author / community ),2,0,0
+serhii-londar,open-source-mac-os-apps,1287,Unknown (No feedback provided),0,0,0
+bettercallzaal,sparkz,267,Are implementated by other PRs/developers,2,0,0
+Kuadrant,authorino-operator,354,Are implementated by other PRs/developers,3,0,0
+Noelo-Lab,kuna,288,Are implementated by other PRs/developers,1,0,0
+punkpeye,awesome-mcp-servers,9930,Are inactivie: (author / community ),3,0,0
+starkware-libs,sequencer,14869,Unknown (No feedback provided),2,0,0
+nubbymong,claude-command-center,106,Are obsolete,2,0,0
+codeforboston,CutePetsBoston,157,Contain choices of non-optimal design solutions,1,0,0
+ollama,ollama,17464,Unknown (No feedback provided),0,0,0
+Zomato,compose-sushi,144,Submission for Verification,0,0,0
+goodfire-ai,param-decomp,995,Unknown (No feedback provided),0,0,0
+Kuadrant,authorino,682,Are implementated by other PRs/developers,2,0,0
+owid,owid-grapher,6893,Submission for Verification,1,0,0
+ollama,ollama,17470,Unknown (No feedback provided),0,0,0
+nubbymong,claude-command-center,107,Are obsolete,2,0,0
+talebook,talebook,866,Are implementated by other PRs/developers,3,0,0
+dust-tt,dust,29019,Unknown (No feedback provided),1,0,1
+ggsegverse,ggseg3d,45,Are implementated by other PRs/developers,6,0,0
+projnanda,nandatown,187,Are obsolete,1,0,0
+bettercallzaal,sparkz,259,Are implementated by other PRs/developers,2,0,0
+PostHog,context-mill,362,Unknown (No feedback provided),1,0,0
+OtterMind,Chat2DB,2502,Are obsolete,1,0,1
+comet-ml,opik-mcp,157,Are implementated by other PRs/developers,1,0,0
+wix,skills,709,Unknown (No feedback provided),0,0,0
+heygen-com,hyperframes,1880,Are implementated by other PRs/developers,1,0,0
+tenstorrent,tt-metal,51105,Are inactivie: (author / community ),2,5,4
+night,betterttv,8186,Unknown (No feedback provided),0,0,0
+AshfordFamily,recvx-decomp,40,Unknown (No feedback provided),0,0,0
+nubbymong,claude-command-center,104,Are obsolete,2,0,0
+melodic-software,claude-code-plugins,1693,Are implementated by other PRs/developers,6,1,1
+supabase,supautils,211,Unknown (No feedback provided),0,0,0
+CambrianTech,continuum,1977,Unknown (No feedback provided),1,0,0
+lukevella,rallly,2728,Contain choices of non-optimal design solutions,3,0,0
+wri,project-zeno,765,Unknown (No feedback provided),0,0,0
+ai-outfitter,outfitter,190,Are implementated by other PRs/developers,1,0,0
+proliferate-ai,proliferate,1071,Are implementated by other PRs/developers,3,2,1
+naporin0624,electron-texture-bridge,58,Are obsolete,1,0,0
+Comfy-Org,ComfyUI_frontend,14892,Unknown (No feedback provided),3,0,0
+Comfy-Org,ComfyUI_frontend,14890,Unknown (No feedback provided),1,0,0
+starkware-libs,sequencer,14864,Unknown (No feedback provided),2,0,0
+NVIDIA,cuopt,1826,Do not add value,3,2,1
+jobright-ai,2026-Consultant-Internship,3,Submission for Verification,0,0,0
+lightdash,lightdash,26661,Are implementated by other PRs/developers,7,1,1
+JuliusBrussee,caveman,673,Are implementated by other PRs/developers,1,0,0
+wri,project-zeno,764,Unknown (No feedback provided),0,0,0
+n8n-io,n8n-docs,4977,Not sure,4,1,2
+grafana,grafana,128852,Unknown (No feedback provided),0,0,0
+puppetlabs,puppetlabs-powershell,442,Unknown (No feedback provided),0,0,0
+punkpeye,awesome-mcp-servers,10314,Are inactivie: (author / community ),4,0,0
