@@ -1,6 +1,6 @@
 """
 Randomly samples N PRs from a collection CSV (e.g. all_rejected.csv) and formats
-them in the layout expected by the RQ2 pipeline (owner, repo_name, pull_number, url).
+them in the layout expected.
 
 """
 
